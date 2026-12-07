@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "genere_le": "2026-11-30T19:14:55+00:00",
- "donnees_au": "2026-11-30",
- "nb_petitions": 6328,
- "sha256": "ac7a05aedf0e5886f0d242c393859641e2d17136cc9e81ff0e3aca9b1625e936",
- "taille_octets": 3669724,
+ "genere_le": "2026-12-07T19:36:32+00:00",
+ "donnees_au": "2026-12-07",
+ "nb_petitions": 6467,
+ "sha256": "5ff66d19f4ef2818ed2cd3b7d40df9acc3ec0497ced726209023d39184c6309d",
+ "taille_octets": 3752460,
  "fichier": "petitions.json"
 }
